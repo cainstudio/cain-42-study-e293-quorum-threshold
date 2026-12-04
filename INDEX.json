@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e293-quorum-threshold-2026-11-25",
+  "seal": "OMEGA-000000248",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T15:33:28Z",
+  "sealed_merkle_root": "29e36c44c68b722e5cad0412003efd80df18d21da6fc2a109acef79d0f7070c6",
+  "root_matches": true,
+  "study_verdict": "QUORUM_THRESHOLD_CONFIRMED"
+ }
+]

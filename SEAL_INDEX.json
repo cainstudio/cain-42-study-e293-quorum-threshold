@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e293-quorum-threshold-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e293-quorum-threshold-2026-11-25/",
+   "decision_id": "fd_b31201fc779947fe9a28fd90",
+   "ip_flagged": 0,
+   "merkle_root": "29e36c44c68b722e5cad0412003efd80df18d21da6fc2a109acef79d0f7070c6",
+   "seal_label": "OMEGA-000000248",
+   "seal_number": 248,
+   "sealed_at": "2026-11-25T15:33:28Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e293_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e293.verification.v1\", \"checks\": 14, \"passed\": 14, \"failed\": [], \"verdict\": \"QUORUM_THRESHOLD_CONFIRMED\", \"false_accepts\": {\"protocol\": 0, \"i"
+  }
+ }
+}
